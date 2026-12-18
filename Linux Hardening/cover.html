@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 794px 1123px; margin: 0; }
+  :root {
+    --c-bg: #f4f5f6;
+    --c-accent: #1d6d95;
+    --c-text: #1f2223;
+    --c-muted: #82888b;
+    --c-mid: #44565f;
+  }
+  html, body {
+    margin: 0; padding: 0;
+    width: 794px; height: 1123px;
+    background: var(--c-bg);
+    font-family: 'Inter', 'Noto Sans SC', sans-serif;
+    color: var(--c-text);
+  }
+  @media screen {
+    html { height: auto; display: flex; justify-content: center; min-height: 100vh; background: var(--c-bg); }
+    body { transform-origin: top center; scale: min(1, calc(100vw / 794), calc(100vh / 1123)); margin: 0 auto; box-shadow: 0 0 60px rgba(0,0,0,0.18); }
+  }
+  .cover { width: 794px; height: 1123px; position: relative; border: none; outline: none; box-shadow: none; }
+
+  /* Layer 1 — background grid (clipped) */
+  .layer1 {
+    position: absolute; inset: 0; overflow: hidden; z-index: 1;
+    background-image:
+      linear-gradient(to right, rgba(29,109,149,0.05) 0.5px, transparent 0.5px),
+      linear-gradient(to bottom, rgba(29,109,149,0.05) 0.5px, transparent 0.5px);
+    background-size: 66px 66px;
+  }
+
+  /* Layer 2 — structure: the ultra-thick left anchor line */
+  .layer2 { position: absolute; inset: 0; z-index: 2; }
+  .anchorline {
+    position: absolute;
+    left: 95px;             /* 0.12 * W */
+    top: 112px;             /* 0.10 * H */
+    height: 899px;          /* to 0.90 * H */
+    width: 8px;             /* 6pt */
+    background: var(--c-accent);
+  }
+
+  /* Layer 3 — content (no overflow: hidden here) */
+  .layer3 { position: absolute; inset: 0; z-index: 3; }
+  .kicker {
+    position: absolute; left: 145px; top: 168px;      /* 0.15 * H */
+    font-size: 16pt; font-weight: 400;
+    letter-spacing: 3pt; text-transform: uppercase;
+    color: var(--c-accent); opacity: 0.6;
+    max-width: 560px;
+  }
+  .hero {
+    position: absolute; left: 145px; top: 337px;      /* 0.30 * H */
+    font-size: 42pt; font-weight: 900; line-height: 1.15;
+    color: var(--c-text);
+    max-width: 580px;
+  }
+  .summary {
+    position: absolute; left: 145px; top: 562px;      /* 0.50 * H */
+    font-size: 16pt; font-weight: 400; line-height: 1.6;
+    color: var(--c-text); opacity: 0.85;
+    max-width: 476px;                                   /* 0.6 * W */
+  }
+  .meta {
+    position: absolute; left: 145px; top: 842px;      /* 0.75 * H */
+    font-size: 16pt; font-weight: 400; line-height: 1.5;
+    color: var(--c-muted);
+    max-width: 520px;
+  }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="layer1"></div>
+    <div class="layer2"><div class="anchorline"></div></div>
+    <div class="layer3">
+      <div class="kicker">Users &middot; Groups &middot; Permissions &middot; Daily Audit</div>
+      <div class="hero">Hardening<br>Linux Mint and<br>an Ubuntu VPS</div>
+      <div class="summary">A source-labeled hardening manual for a personal Linux Mint desktop and a remote Ubuntu VPS: dedicated users, groups, and file permissions, the Hermes Desktop agent on its own account, and daily audit plus change-diff scripts with root-owned logs.</div>
+      <div class="meta">Prepared for the machine owner<br>December 2026 &middot; Hermes Desktop edition</div>
+    </div>
+  </div>
+</body>
+</html>
