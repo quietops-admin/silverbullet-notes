@@ -1,5 +1,7 @@
 # Red Team Notes
 
+### For docs 1
+
 What you were describing is usually called a **field guide** or **runbook** — and yours is now built: a 47-page reference organized the way an operation actually runs, delivered as an editable Word master plus a print-ready PDF of the same content.
 
 - [Red_Team_Network_Operations_Field_Guide.docx](/home/z/my-project/download/Red_Team_Network_Operations_Field_Guide.docx) — the living master copy
@@ -20,3 +22,15 @@ Every command sits in a copy-paste-ready block with a one-line *what it does* an
 One note for the .docx: the Table of Contents is field-based — right-click it in Word and choose **Update Field** if you edit the content.
 
 Natural next steps: mark it up with your own go-to flag combos (that's what v1.1 is for), and if you'd like, I can add sections — reporting/evidence capture, wireless, cloud, or a fill-in "what worked" page per engagement.
+
+### For docs 2
+
+Final verification round on the rebuilt files:
+Your IoT practice playbook is ready — same visual family as your network field guide, in both formats:
+
+- [IoT_Field_Operations_Playbook.docx](/home/z/my-project/download/IoT_Field_Operations_Playbook.docx)
+- [IoT_Field_Operations_Playbook.pdf](/home/z/my-project/download/IoT_Field_Operations_Playbook.pdf)
+
+**47 pages, 8 practice drills on exactly the gear you own:** smart TV (webOS SSAP, Samsung WS token, ADB, Roku ECP), Google Home/Chromecast (cast hijack + phishing overlay, guest mode, BT speaker takeover), and Bluetooth/BLE (bettercap recon, GATT reads/writes, tracking). Plus a 20-minute demo-day run of show with impact statements, severity mapping, evidence capture plans, per-drill restore steps, and a remediation runbook so you can close findings too. All checks passed: 9/9 postcheck, 75 TOC entries verified against real pages, no blank pages or placeholders.
+
+Next step suggestion: start with the Chapter 2 lab setup, then run Drill D1 this week — it takes about 10 minutes. Good luck with the field op.
